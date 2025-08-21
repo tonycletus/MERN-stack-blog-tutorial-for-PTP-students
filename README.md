@@ -23,7 +23,7 @@ Before running this application, make sure you have the following installed:
 1. **Clone the repository**
    ```bash
    git clone <your-repo-url>
-   cd MERN-stack-blog-tutorial
+   cd MERN-stack-blog-tutorial-for-PTP-students/
    ```
 
 2. **Install dependencies**
@@ -122,7 +122,7 @@ POST /api/login
 ## 📁 Project Structure
 
 ```
-MERN-start-blog-tutorial/
+MERN-stack-blog-tutorial-for-PTP-students/
 ├── db.js              # Database connection configuration
 ├── server.js          # Express server and API routes
 ├── package.json       # Project dependencies and scripts
